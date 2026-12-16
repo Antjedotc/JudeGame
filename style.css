@@ -1,0 +1,46 @@
+body {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+#viewbox{
+    
+    position:relative;
+    width: 400px;
+    height:240px;
+}
+
+#viewbox canvas {
+    position: absolute;
+    inset: 0;
+    
+  image-rendering: pixelated;
+    touch-action: none;
+}
+
+.canvFloor{
+    z-index: 1;
+}
+
+.canvEntities{
+    z-index: 2;
+}
+
+.canvInterface{
+    z-index: 3;
+}
+
+h2{
+    color: red;
+}
+
+p {
+    color: blue;
+}
+
+
+
+
